@@ -2,9 +2,9 @@
 
 Software Engineer at **Thirtyone:eight**, a safeguarding charity, and studying a BSc in Computer Science with Artificial Intelligence at the Open University alongside it. I build and ship my own apps the rest of the time.
 
----
+**The full story is on my portfolio: [joshan.dev](https://joshan.dev)**
 
-<h1 align="center">👉 <a href="https://joshan.dev"><b>MY PORTFOLIO: JOSHAN.DEV</b></a> 👈</h1>
+---
 
 ## Background
 
