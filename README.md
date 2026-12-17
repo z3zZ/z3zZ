@@ -4,9 +4,7 @@ Software Engineer at **Thirtyone:eight**, a safeguarding charity, and studying a
 
 ---
 
-<h1 align="center">👉 <a href="https://joshan.dev"><b>SEE MY FULL PORTFOLIO: JOSHAN.DEV</b></a> 👈</h1>
-
----
+<h1 align="center">👉 <a href="https://joshan.dev"><b>MY PORTFOLIO: JOSHAN.DEV</b></a> 👈</h1>
 
 ## Background
 
